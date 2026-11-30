@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+.code-tracker/
+/build/
+/demo/CMakeUserPresets.json
